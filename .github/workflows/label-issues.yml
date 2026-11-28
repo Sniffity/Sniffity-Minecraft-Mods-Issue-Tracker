@@ -1,0 +1,58 @@
+name: Label issues
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const body = issue.body || '';
+            const mods = {
+              'Panthalassa': '0b3d91',
+              'Pangaea': '1e6b2e',
+              'Panaeria': '6a2c91',
+              'Prehistoric Core': '8a6d3b',
+              'SniffLib': '555555',
+            };
+            const kinds = {
+              '[Bug]': ['bug', 'd73a4a'],
+              '[Suggestion]': ['suggestion', 'a2eeef'],
+            };
+            const wanted = [];
+            const match = body.match(/### Mod\s+([^\n]+)/);
+            if (match && mods[match[1].trim()]) {
+              wanted.push([match[1].trim(), mods[match[1].trim()]]);
+            }
+            for (const [prefix, label] of Object.entries(kinds)) {
+              if (issue.title.startsWith(prefix)) {
+                wanted.push(label);
+              }
+            }
+            const present = issue.labels.map(label => label.name);
+            const stale = present.filter(name => mods[name] && !wanted.some(([wantedName]) => wantedName === name));
+            for (const name of stale) {
+              await github.rest.issues.removeLabel({ ...context.repo, issue_number: issue.number, name });
+            }
+            for (const [name, color] of wanted) {
+              try {
+                await github.rest.issues.getLabel({ ...context.repo, name });
+              } catch (error) {
+                if (error.status !== 404) {
+                  throw error;
+                }
+                await github.rest.issues.createLabel({ ...context.repo, name, color });
+              }
+            }
+            const names = wanted.map(([name]) => name).filter(name => !present.includes(name));
+            if (names.length > 0) {
+              await github.rest.issues.addLabels({ ...context.repo, issue_number: issue.number, labels: names });
+            }

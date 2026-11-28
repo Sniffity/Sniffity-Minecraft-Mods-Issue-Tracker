@@ -1,0 +1,29 @@
+name: Suggestion
+description: An idea for one of the mods.
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your idea. Please check the open issues first, in case someone has already suggested it.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is the suggestion for?
+      options:
+        - Panthalassa
+        - Pangaea
+        - Panaeria
+        - Prehistoric Core
+        - SniffLib
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Describe what you'd like to see, and why.
+    validations:
+      required: true

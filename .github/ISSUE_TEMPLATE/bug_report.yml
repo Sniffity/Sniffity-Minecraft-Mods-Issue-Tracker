@@ -1,0 +1,82 @@
+name: Bug report
+description: Something in one of the mods doesn't work as it should.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please check the open issues first, in case it has already been reported.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Mod
+      description: Which mod is the bug in? If you're not sure, pick the one whose blocks, items or creatures are involved.
+      options:
+        - Panthalassa
+        - Pangaea
+        - Panaeria
+        - Prehistoric Core
+        - SniffLib
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: As shown in the mod list or the jar's file name.
+      placeholder: "2.1.0-BETA"
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge version
+      placeholder: "21.1.265"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what happened, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: List them, or write "none". If you can, check whether the problem still happens with only the prehistoric mods and their dependencies installed.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or crash report
+      description: Paste a link to your latest.log or crash report, for example on https://mclo.gs or a GitHub Gist.
+    validations:
+      required: false
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag files in here, or paste links. Videos are especially useful for movement and attack problems.
+    validations:
+      required: false
