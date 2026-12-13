@@ -7,7 +7,6 @@ Bug reports and suggestions for these NeoForge mods:
 | Panthalassa | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/panthalassa-prehistoric) |
 | Pangaea | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pangaea-prehistoric) |
 | Panaeria | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/panaeria-prehistoric) |
-| Prehistoric Core | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/prehistoric-core) |
 | SniffLib | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/snifflib) |
 
 The mods' source code is not public. This repository only holds issues.
