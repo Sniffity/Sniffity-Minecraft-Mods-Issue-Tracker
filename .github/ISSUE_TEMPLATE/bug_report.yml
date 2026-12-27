@@ -15,6 +15,7 @@ body:
         - Panthalassa
         - Pangaea
         - Panaeria
+        - TNT Yeeters
         - SniffLib
         - Not sure
     validations:
@@ -24,21 +25,31 @@ body:
     attributes:
       label: Mod version
       description: As shown in the mod list or the jar's file name.
-      placeholder: "2.1.0-BETA"
+      placeholder: "2.3.0"
     validations:
       required: true
   - type: input
     id: minecraft-version
     attributes:
       label: Minecraft version
-      placeholder: "1.21.1"
+      placeholder: "26.4.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: mod-loader
+    attributes:
+      label: Mod loader
+      options:
+        - NeoForge
+        - Fabric
     validations:
       required: true
   - type: input
-    id: neoforge-version
+    id: loader-version
     attributes:
-      label: NeoForge version
-      placeholder: "21.1.265"
+      label: Mod loader version
+      description: The version of NeoForge or Fabric Loader.
+      placeholder: "26.4.0.34-beta for NeoForge, 0.20.1 for Fabric"
     validations:
       required: true
   - type: textarea
@@ -62,7 +73,7 @@ body:
     id: other-mods
     attributes:
       label: Other mods installed
-      description: List them, or write "none". If you can, check whether the problem still happens with only the prehistoric mods and their dependencies installed.
+      description: List them, or write "none". If you can, check whether the problem still happens with only this mod and the mods it needs installed.
     validations:
       required: false
   - type: textarea

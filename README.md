@@ -1,15 +1,16 @@
 # Sniffity's Minecraft Mods: Issue Tracker
 
-Bug reports and suggestions for these NeoForge mods:
+Bug reports and suggestions for these Minecraft mods, for NeoForge and Fabric:
 
 | Mod | Download |
 |---|---|
 | Panthalassa | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/panthalassa-prehistoric) |
 | Pangaea | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pangaea-prehistoric) |
 | Panaeria | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/panaeria-prehistoric) |
+| TNT Yeeters | Coming soon |
 | SniffLib | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/snifflib) |
 
-The mods' source code is not public. This repository only holds issues.
+This repository only holds issues, not the mods' source code.
 
 ## Reporting a bug or suggesting something
 
