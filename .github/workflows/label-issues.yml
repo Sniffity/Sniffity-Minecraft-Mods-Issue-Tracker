@@ -21,6 +21,7 @@ jobs:
               'Pangaea': '1e6b2e',
               'Panaeria': '6a2c91',
               'TNT Yeeters': 'c2410c',
+              'Famous Paintings': 'b8860b',
               'SniffLib': '555555',
             };
             const kinds = {

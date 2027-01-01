@@ -8,6 +8,7 @@ Bug reports and suggestions for these Minecraft mods, for NeoForge and Fabric:
 | Pangaea | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pangaea-prehistoric) |
 | Panaeria | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/panaeria-prehistoric) |
 | TNT Yeeters | Coming soon |
+| Famous Paintings | Coming soon |
 | SniffLib | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/snifflib) |
 
 This repository only holds issues, not the mods' source code.
