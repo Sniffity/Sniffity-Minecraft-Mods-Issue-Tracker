@@ -26,7 +26,7 @@ body:
     attributes:
       label: Mod version
       description: As shown in the mod list or the jar's file name.
-      placeholder: "2.3.0"
+      placeholder: "2.4.0"
     validations:
       required: true
   - type: input
